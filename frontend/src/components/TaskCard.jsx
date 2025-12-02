@@ -27,7 +27,7 @@ export default function TaskCard({ task, onEdit, onDelete, onDragStart }) {
       <div className="task-card-footer">
         <span className="due-date">{formattedDueDate}</span>
         <button
-          className="btn-link danger"
+         className="delete-pill"
           onClick={(e) => {
             e.stopPropagation();
             onDelete(task.id);

@@ -34,7 +34,7 @@ export default function TaskList({ tasks, onEdit, onDelete }) {
             </td>
             <td>
               <button
-                className="btn-link danger"
+                className="delete-pill"
                 onClick={(e) => {
                   e.stopPropagation();
                   onDelete(task.id);

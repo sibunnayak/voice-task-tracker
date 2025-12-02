@@ -54,19 +54,6 @@ body {
   color: white;
 }
 
-.btn-link {
-  border: none;
-  background: none;
-  cursor: pointer;
-  font-size: 0.8rem;
-  text-decoration: underline;
-  padding: 0;
-}
-
-.btn-link.danger {
-  color: #b91c1c;
-}
-
 .filters-bar {
   display: flex;
   gap: 8px;
@@ -204,6 +191,24 @@ body {
 .priority-low {
   background-color: #dcfce7; 
   border-color: #22c55e;
+}
+
+.delete-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-pill:hover {
+  background: #b91c1c;
 }
 
 .task-list {
