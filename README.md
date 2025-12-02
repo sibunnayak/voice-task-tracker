@@ -34,6 +34,7 @@ LOG_LEVEL=debug
 GEMINI_API_KEY=your api
 GEMINI_MODEL=your model
 APP_TIMEZONE=your timezone
+FRONTEND_API_BASE_URL = your frontend endpoint for cors
 
 1.3 Installation
 Backend Install
